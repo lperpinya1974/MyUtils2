@@ -35,6 +35,7 @@ public class MyUtilsTest {
         assertEquals(1, MyUtils.factorial(1));
         assertEquals(120, MyUtils.factorial(5));
         assertEquals(24, MyUtils.factorial(4));
+        assertEquals(6, MyUtils.factorial(3));
     }
 
     @Test
